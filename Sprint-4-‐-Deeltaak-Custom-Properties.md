@@ -14,6 +14,8 @@ Elke huisstijl heeft zijn eigen kleurenpalet, waarvan de kleuren vaak terugkomen
 
 ## Randen
 
+In Custom Properties kun je vrijwel alles qua code verwerken. De variabele vervangt namelijk gewoon de code die je normaalgesproken zou gebruiken. Zo kun je dus ook borders als variabele gebruiken. In dit geval geef ik de CP een naam, die ik vervolgens allemaal code mee geef om de border te definiëren. 
+
 ![image](https://github.com/TygoWolven/look-and-feel-custom-properties/assets/144010858/f7fb7cd1-cd2e-4bc8-a8dc-f0b648126c5f)
 
 
