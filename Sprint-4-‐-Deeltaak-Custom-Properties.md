@@ -8,7 +8,15 @@ In de volgende screenshot is te zien hoe ik mijn variabelen heb opgezet voor de 
 
 ## Kleuren
 
+Elke huisstijl heeft zijn eigen kleurenpalet, waarvan de kleuren vaak terugkomen. Mocht je een kleur van je huisstijl willen veranderen, hoef je met CP maar 1 regel code aan te passen. De CP zal dan automatisch alle variabelen door je css-bestanden aanpassen naar die kleur. Dit kan je veel tijd en werk schelen als je vanaf het begin al gebruik maakt van Custom Properties.
+
+![image](https://github.com/TygoWolven/look-and-feel-custom-properties/assets/144010858/8928e141-b182-43a4-bb01-99ba135c81a1)
 
 ## Randen
 
+![image](https://github.com/TygoWolven/look-and-feel-custom-properties/assets/144010858/f7fb7cd1-cd2e-4bc8-a8dc-f0b648126c5f)
+
+
 ## Typografie
+
+![image](https://github.com/TygoWolven/look-and-feel-custom-properties/assets/144010858/44d8b203-6505-405a-a2d0-4fe0c6f85596)
