@@ -21,4 +21,6 @@ In Custom Properties kun je vrijwel alles qua code verwerken. De variabele verva
 
 ## Typografie
 
+Als laatste heb ik voor de typografie een aantal Custom Properties opgesteld. Over het algemeen heb je voor typografie geen CP nodig, tenzij je met veel verschillende elementen werkt die allemaal dezelfde font nodig hebben. Bij fonts is het altijd handig om een fallback-font te hebben. Dit kun je zien als een reserve-font. Stel dat het apparaat de eerste font niet kan laden, probeert hij de tweede, en dan de derde enzovoorts, totdat het apparaat een font heeft gevonden die hij wel kan laden.
+
 ![image](https://github.com/TygoWolven/look-and-feel-custom-properties/assets/144010858/44d8b203-6505-405a-a2d0-4fe0c6f85596)
