@@ -8,6 +8,7 @@ In de volgende screenshot is te zien hoe ik mijn variabelen heb opgezet voor de 
 
 ## Kleuren
 
+
 ## Randen
 
 ## Typografie
