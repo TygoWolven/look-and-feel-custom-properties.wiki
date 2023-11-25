@@ -1,1 +1,1 @@
-![image](https://github.com/TygoWolven/look-and-feel-custom-properties/assets/144010858/cd05dc73-9ac1-405e-85df-c3178d1716ac)
+![image](https://github.com/TygoWolven/look-and-feel-custom-properties/assets/144010858/cb2ca246-e336-4982-b9a6-86bc816ac3f5)
