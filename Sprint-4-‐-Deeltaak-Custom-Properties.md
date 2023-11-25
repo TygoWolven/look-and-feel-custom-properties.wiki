@@ -7,3 +7,7 @@ In de volgende screenshot is te zien hoe ik mijn variabelen heb opgezet voor de 
 ![image](https://github.com/TygoWolven/look-and-feel-custom-properties/assets/144010858/cb2ca246-e336-4982-b9a6-86bc816ac3f5)
 
 ## Kleuren
+
+## Randen
+
+## Typografie
